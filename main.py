@@ -3,13 +3,17 @@
 Writes the single entry line to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output/entry.txt). Standard library only. Writes directly
 to the target path (no temp file + rename) and chmods it 0o644.
+
+Revision (parent session, applying reviser analysis 45/50): punch
+tightened from "told myself the rename counts as a code review" to
+"called the rename the code review" — 112 -> 99 chars, Tight 9 -> 10.
 """
 
 import os
 
 ENTRY = (
     '4:47 PM Friday. I renamed the branch "hotfix-final-FINAL-v3" '
-    "and told myself the rename counts as a code review."
+    "and called the rename the code review."
 )
 
 

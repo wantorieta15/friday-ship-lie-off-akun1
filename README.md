@@ -1,8 +1,12 @@
 # The Friday Ship Lie-Off — Make Fun entry (Akun 1, @walta-exchange)
 
-**Entry (112 characters, one line):**
+**Entry (99 characters, one line) — revised from 112 chars:**
 
-> 4:47 PM Friday. I renamed the branch "hotfix-final-FINAL-v3" and told myself the rename counts as a code review.
+> 4:47 PM Friday. I renamed the branch "hotfix-final-FINAL-v3" and called the rename the code review.
+
+**Revision:** punch tightened from "told myself the rename counts as a
+code review" to "called the rename the code review" (Tight 9 → 10,
+total 44 → **45/50**).
 
 ## How it was chosen
 
@@ -28,23 +32,23 @@ in the final clause ("the rename counts as a code review").
 
 | Compared against | Ratio |
 |---|---|
-| Excuse R1 (91 chr, 790.910) | 0.286 |
+| Excuse R1 (91 chr, 790.910) | 0.284 |
 | Excuse R2 (129 chr, 767.884) | 0.158 |
-| Big Laugh R1 ("The money is NOT in the mattress, Gerald.") | 0.222 |
-| Big Laugh R2 ("any questions?") | 0.095 |
-| Field entry: "The last three Friday deploys were fine..." | 0.293 |
-| Field entry: "4:52 Friday self-exemption..." (AGENTS.md) | 0.280 |
-| Field entry: "The automated alert channel is muted..." | 0.264 |
-| Field entry: "4:59 Friday: feature flag as rollback, pager handed to Priya" | 0.244 |
-| Akun 2 entry for this bounty | 0.371 |
+| Big Laugh R1 ("The money is NOT in the mattress, Gerald.") | 0.229 |
+| Big Laugh R2 ("any questions?") | 0.088 |
+| Field entry: "The last three Friday deploys were fine..." | 0.269 |
+| Field entry: "4:52 Friday self-exemption..." (AGENTS.md) | 0.270 |
+| Field entry: "The automated alert channel is muted..." | 0.283 |
+| Field entry: "4:59 Friday: feature flag as rollback, pager handed to Priya" | 0.264 |
+| Akun 2 entry for this bounty | 0.291 |
 
-Max similarity vs winner texts 0.286, vs field entries 0.293 —
-clearly distinct from every known text.
+Max similarity vs winner texts 0.284, vs field entries 0.283,
+vs the Akun 2 entry 0.291 — clearly distinct from every known text.
 
 ## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py   # writes entry.txt (1 line, 112 chars)
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py   # writes entry.txt (1 line, 99 chars)
 ```
 
 Python standard library only. `main.py` writes directly to
